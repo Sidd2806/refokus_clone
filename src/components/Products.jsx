@@ -2,7 +2,7 @@ import React, { useState } from "react";
 import Product from "./Product";
 import { motion } from "motion/react";
 import video1 from "../assets/arqitel-D3jJRwFT.mp4";
-import video2 from "../assets/ttr-CUQdDHBJ.mp4";
+import video2 from "../assets/ttr-CUQdDHBj.mp4";
 import video3 from "../assets/yir-BzJiRbqx.mp4";
 import video4 from "../assets/yahoo-D7WzLbum.mp4";
 
